@@ -165,3 +165,7 @@ Frontend Development Practice Assignment 2
 No backend or database is required.
 
 All expense data is managed using TypeScript and browser localStorage.
+
+Link:
+
+file:///C:/Users/nages/OneDrive/Documents/personal-expense-tracker/index.html
